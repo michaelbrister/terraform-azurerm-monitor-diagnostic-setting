@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-monitor-diagnostic-setting/test
+module github.com/michaelbrister/terraform-azurerm-monitor-diagnostic-setting/test
 
 go 1.26.0
 

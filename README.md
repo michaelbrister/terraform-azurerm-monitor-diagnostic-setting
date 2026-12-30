@@ -8,7 +8,7 @@ Replace the sample IDs with outputs from the resources in your stack.
 
 ```hcl
 module "diagnostic_setting" {
-  source                     = "../../tf-module-azurerm-monitor-diagnostic-setting"
+  source                     = "../../terraform-azurerm-monitor-diagnostic-setting"
   workload                   = "orders"
   environment                = "dev"
   rule_name                  = "sample"
